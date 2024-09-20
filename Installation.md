@@ -28,13 +28,14 @@
 
 ## Steps
 ### Initialise Backend (All steps in backend to be done in API)
-1. Set up MySQL
+1. Set up MySQL -> Create a schema.
+
 2. Go to api folder. Duplicate '.env-example' file and rename it to '.env'. 
  
 ```
 cd {file_path}/innovatux/api
 ```
-3. Edit the DB config in the .env file (DB_USERNAME & DB_PASSWORD). 
+3. Edit the DB config in the .env file (DB_DATABASE, DB_USERNAME, DB_PASSWORD). 
 4. Install modules/dependencies
 ```
 composer install
